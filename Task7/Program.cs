@@ -29,7 +29,7 @@ class Program
         Console.Write(prompt);
         while (true)
         {
-            string s = Console.ReadLine();
+            string s = Console.ReadLine() ?? "";
             if (TimeSpan.TryParseExact(s, @"hh\:mm", null, out _))
                 return s;
             Console.Write("Уақытты сс:мм форматында енгізіңіз (мысалы 08:30): ");
@@ -59,7 +59,7 @@ class Program
         {
             Console.WriteLine($"--- {i + 1}-жазба ---");
             Console.Write("Баратын пункті: ");
-            trains[i].Destination = Console.ReadLine();
+            trains[i].Destination = Console.ReadLine() ?? "";
 
             if (i == 0)
             {
